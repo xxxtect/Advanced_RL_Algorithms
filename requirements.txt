@@ -1,0 +1,18 @@
+# Advanced RL Algorithms - Requirements
+# 高级强化学习算法依赖包
+
+# 核心深度学习框架
+torch>=1.9.0
+torchvision>=0.10.0
+
+# 科学计算
+numpy>=1.20.0
+
+# 可选：TensorBoard 可视化
+tensorboard>=2.6.0
+
+# 可选：进度条
+tqdm>=4.60.0
+
+# 可选：配置文件支持
+pyyaml>=5.4.0
